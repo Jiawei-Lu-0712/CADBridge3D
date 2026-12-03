@@ -1,0 +1,17 @@
+% === generated; do not hand-edit ===
+\begin{table}[htbp]
+    \centering
+    \caption{Stitching performance on cropped scenarios with reduced actual view overlap (default algorithm parameters, three seeds per scenario). The measured mean pairwise overlap is the 1\,mm occupancy proxy evaluated in the CAD frame with the formal-baseline registration; the uncropped reference measures 13.2\%. Coverage/RMSE: fused-cloud C2P statistics (mean $\pm$ standard deviation over seeds). Inter-view MAE (mm): CAD-independent overlap-consistency error of the two physically overlapping view pairs (left--middle / middle--right, $r = 1$\,mm); the left--right pair has no physical overlap in any scenario.}
+    \label{tab:sens_overlap}
+    \small
+    \begin{tabular}{lcccccc}
+    \toprule
+    \textbf{Scenario} & \textbf{Overlap (\%)} & \textbf{Coverage (\%)} & \textbf{Worst (\%)} & \textbf{RMSE (mm)} & \textbf{L--M MAE} & \textbf{M--R MAE} \\
+    \midrule
+    80\% & 9.9 & 87.1 $\pm$ 0.70 & 86.2 & 0.6678 & 0.197 & 0.344 \\
+    60\% & 8.2 & 87.0 $\pm$ 0.94 & 85.9 & 0.6728 & 0.212 & 0.345 \\
+    40\% & 5.0 & 87.5 $\pm$ 0.14 & 87.4 & 0.6690 & 0.196 & 0.427 \\
+    20\% & 2.9 & 74.7 $\pm$ 11.10 & 64.3 & 0.8576 & 0.250 & 0.283 \\
+    \bottomrule
+    \end{tabular}
+    \end{table}

@@ -1,0 +1,39 @@
+{
+  "device": "NVIDIA GeForce GTX 1650",
+  "model_load_s": 1.4516117572784424,
+  "pairs": [
+    {
+      "src": "src0",
+      "src_points": 7004,
+      "collate_s": 0.18962979316711426,
+      "transfer_s": 0.0,
+      "inference_s": 4.571146488189697,
+      "correspondences": 674
+    },
+    {
+      "src": "src1",
+      "src_points": 6429,
+      "collate_s": 0.33234643936157227,
+      "transfer_s": 0.0,
+      "inference_s": 0.755591630935669,
+      "correspondences": 102
+    },
+    {
+      "src": "src2",
+      "src_points": 6265,
+      "collate_s": 0.2915165424346924,
+      "transfer_s": 0.0,
+      "inference_s": 0.7639291286468506,
+      "correspondences": 950
+    }
+  ],
+  "neighbor_limits": [
+    38,
+    36,
+    36,
+    38
+  ],
+  "voxel": 0.0075,
+  "ref_points": 20163,
+  "peak_vram_mb": 2669.71044921875
+}

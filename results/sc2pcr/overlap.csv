@@ -1,0 +1,7 @@
+# inter-view overlap consistency (CAD-independent)
+# radius_mm,1
+# note: both sides voxel-downsampled to 0.05mm (floor ~0.025mm); query points subsampled to <= 300000 per direction (fixed seed)
+# pair,points_i,points_j,overlap_frac_i_to_j,mae_i_to_j,rmse_i_to_j,std_i_to_j,overlap_frac_j_to_i,mae_j_to_i,rmse_j_to_i,std_j_to_i,mae_both,rmse_both,std_both
+0-1,300000,300000,0.00445,0.72961,0.756967,0.201662,0.00640667,0.725995,0.751108,0.1926,0.727477,0.753515,0.196373
+0-2,300000,300000,0,0,0,0,0,0,0,0,0,0,0
+1-2,300000,300000,0,0,0,0,0,0,0,0,0,0,0

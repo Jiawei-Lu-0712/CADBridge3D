@@ -1,0 +1,14 @@
+* text=auto
+*.cpp text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.pdf binary
+*.png binary
+*.npz binary
+*.pcd binary
+*.ply binary

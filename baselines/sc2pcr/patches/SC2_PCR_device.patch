@@ -1,0 +1,20 @@
+--- patches/SC2_PCR.py.orig	2026-08-30 20:55:24.575033400 +0800
++++ SC2-PCR-plusplus/SC2_PCR.py	2026-08-30 20:55:30.335874400 +0800
+@@ -336,7 +336,7 @@
+         distance = torch.sqrt(2 - 2 * (src_desc[0] @ tgt_desc[0].T) + 1e-6)
+         distance = distance.unsqueeze(0)
+         source_idx = torch.argmin(distance[0], dim=1)
+-        corr = torch.cat([torch.arange(source_idx.shape[0])[:, None].cuda(), source_idx[:, None]], dim=-1)
++        corr = torch.cat([torch.arange(source_idx.shape[0], device=source_idx.device)[:, None], source_idx[:, None]], dim=-1)
+ 
+         # relax_num = distance.shape[1] // 50
+         # if relax_num < 100:
+@@ -387,7 +387,7 @@
+             _, mask_min_idx = renew_distance.min(dim=-1)
+ 
+             # 3. find the correspondences whose alignment error is less than the threshold
+-            corr = torch.cat([torch.arange(mask_min_idx.shape[1])[:, None].cuda(), mask_min_idx[0][:, None]], dim=-1)
++            corr = torch.cat([torch.arange(mask_min_idx.shape[1], device=mask_min_idx.device)[:, None], mask_min_idx[0][:, None]], dim=-1)
+             verify_mask = warped_neighbors
+             verify_mask_row = verify_mask.sum(-1) > 0
+ 

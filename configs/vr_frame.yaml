@@ -1,0 +1,24 @@
+name: vr_frame
+units: mm
+reference_view: middle
+
+data_root: data/vr_frame
+cad_mesh: cad/cad_mesh.ply
+cad_template: cad/cad_template_poisson_r0.5mm.pcd
+views:
+  - name: left
+    cloud: preprocessed/left_cleaned.pcd
+  - name: middle
+    cloud: preprocessed/middle_cleaned.pcd
+  - name: right
+    cloud: preprocessed/right_cleaned.pcd
+
+evaluation:
+  protocol: C2P
+  tolerance_mm: 0.5
+  template_points: 26315
+  template_median_nearest_neighbour_mm: 0.512
+
+scope_notes:
+  - Inputs are preprocessed point clouds; raw acquisition and ROI preprocessing are external.
+  - The sampled CAD template is provided; Poisson-disk sampling is external.

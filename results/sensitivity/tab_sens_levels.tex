@@ -1,0 +1,23 @@
+\begin{table}[htbp]
+\centering
+\caption{Parameter levels tested in the one-factor-at-a-time sensitivity study. Each level replaces exactly one parameter of the formal configuration (marked in bold); the remaining parameters are kept at their formal values for every run.}
+\label{tab:sens_levels}
+\small
+\begin{tabular}{lll}
+\toprule
+\textbf{Parameter} & \textbf{Formal default} & \textbf{Tested levels} \\
+\midrule
+IVD radii (mm) & \textbf{2, 4, 8} & \{1, 2, 4\}; \{1.5, 3, 6\}; \{2.5, 5, 10\}; \{3, 6, 12\} \\
+Voxel size, coarse + IVD (mm) & \textbf{1.0} & 0.5; 0.75; 1.25; 1.5 \\
+Keypoint cap & \textbf{3000} & 50; 100; 150; 200 \\
+$k$-NN candidates & \textbf{1000} & 100; 250; 500; 2000 \\
+Distance tolerance & \textbf{0.20} & 0.10; 0.15; 0.25; 0.30 \\
+Normal tolerance & \textbf{0.25} & 0.10; 0.20; 0.30; 0.40 \\
+Curvature threshold & \textbf{0.40} & 0.20; 0.30; 0.50; 0.60 \\
+Score radius (mm) & \textbf{10} & 5; 7.5; 12.5; 15 \\
+ICP max.\ correspondence (mm) & \textbf{3.0} & 1; 2; 4; 5 \\
+Score threshold scale & \textbf{1.0} & 0.75; 0.9; 1.1; 1.25 (inner thresholds scaled, last level fixed at 1.0) \\
+Score weights & \textbf{16, 8, 4, 2, 1} & 1, 1, 1, 1, 1 (uniform); 5, 4, 3, 2, 1 (linear); 32, 8, 4, 2, 1; 64, 16, 4, 2, 1 \\
+\bottomrule
+\end{tabular}
+\end{table}

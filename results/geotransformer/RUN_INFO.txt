@@ -1,0 +1,4 @@
+对比试验3：GeoTransformer（零样本迁移）
+缩放 0.0，体素 0.0075（缩放系）
+配准：gt_register.py（官方权重）
+融合/评估：cad_match.exe --fuse/--evaluate/--overlap

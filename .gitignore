@@ -1,0 +1,41 @@
+# Build products
+build/
+build-*/
+out/
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.pdb
+*.ilk
+*.ipch
+
+# IDE and OS files
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated experiment runs
+results/runs/
+experiments/sensitivity/results/
+experiments/sensitivity/build_sensitivity/
+experiments/sensitivity/overlap_sets/
+
+# Generated or external geometry is ignored by default.
+*.pcd
+*.ply
+*.stl
+*.obj
+
+# The released dataset is intentionally versioned in this repository.
+!data/**/*.pcd
+!data/**/*.ply
